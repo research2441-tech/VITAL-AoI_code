@@ -1,0 +1,73 @@
+{
+ "eICU": {
+  "stays": 2296,
+  "groups": 186,
+  "patient_days": 4592.4013888888885,
+  "median_hours": 50.625,
+  "onsets": 20813,
+  "sustained": 9986,
+  "urgent_frac": 0.23988130755846993,
+  "obs_per_min": 0.5082844628747951,
+  "availability": [
+   0.712,
+   0.725,
+   0.79,
+   0.814,
+   0.794
+  ],
+  "split": {
+   "train": 1376,
+   "val": 458,
+   "test": 462
+  }
+ },
+ "MIMIC-IV": {
+  "stays": 136,
+  "groups": 99,
+  "patient_days": 278.98333333333335,
+  "median_hours": 51.35,
+  "onsets": 904,
+  "sustained": 861,
+  "urgent_frac": 0.3239540394687058,
+  "obs_per_min": 0.082945884978727,
+  "availability": [
+   0.981,
+   0.97,
+   0.965,
+   0.981,
+   0.94
+  ],
+  "split": {
+   "train": 0,
+   "val": 0,
+   "test": 136
+  }
+ },
+ "VitalDB": {
+  "stays": 850,
+  "groups": 833,
+  "patient_days": 83.65,
+  "median_hours": 1.7416666666666667,
+  "onsets": 725,
+  "sustained": 94,
+  "urgent_frac": 0.19024374045294548,
+  "obs_per_min": 3.5789725011159224,
+  "availability": [
+   0.098,
+   1.0,
+   0.969,
+   1.0,
+   0.697
+  ],
+  "split": {
+   "train": 515,
+   "val": 168,
+   "test": 167
+  },
+  "anaesthesia": {
+   "General": 517,
+   "Spinal": 262,
+   "Sedationalgesia": 71
+  }
+ }
+}
